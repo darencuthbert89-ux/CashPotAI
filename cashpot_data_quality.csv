@@ -1,0 +1,8 @@
+Date,Draw Number / Range,Issue,Resolution / Detail,Status
+2026-01-02,36838,Legacy draw-number typo,Corrected from 36837 to 36838 based on surrounding sequence,Corrected
+2025-10-31,36465,Legacy draw-number typo,Corrected from 35465 to 36465 based on surrounding sequence,Corrected
+2025-10-30,36459,Legacy draw-number typo,Corrected from 36259 to 36459 based on surrounding sequence,Corrected
+2026-03-10,37235,Missing result,Inserted Early Bird winning number 3 as confirmed by the user,Corrected
+,25842,Historical sequence gap,Gap already exists in the legacy historical workbook; no source was provided to resolve it,Open
+,25854,Historical sequence gap,Gap already exists in the legacy historical workbook; no source was provided to resolve it,Open
+,27454,Historical sequence gap,Gap already exists in the legacy historical workbook; no source was provided to resolve it,Open
